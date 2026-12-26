@@ -1,0 +1,28 @@
+{
+ "zones": 40,
+ "history_rows": 57600,
+ "forecast_mae": 2.85,
+ "naive_mae": 4.17,
+ "solver_status": "optimal",
+ "completed_flat": 4304,
+ "completed_optimised": 4462,
+ "completion_lift_pct": 3.66,
+ "payout_share_flat": 0.62,
+ "payout_share_optimised": 0.62,
+ "min_margin": 0.3,
+ "did_estimate_pct": 5.94,
+ "did_ci_pct": [
+  4.06,
+  7.78
+ ],
+ "did_true_effect_pct": 5.47,
+ "did_ci_excludes_zero": true,
+ "ci_covers_truth": true,
+ "placebo_estimate_pct": 1.2,
+ "placebo_ci_pct": [
+  -0.74,
+  3.13
+ ],
+ "placebo_ci_covers_zero": true,
+ "seconds": 2.2
+}
